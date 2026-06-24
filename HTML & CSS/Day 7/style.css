@@ -1,0 +1,15 @@
+.a{
+    /* border:2px solid rgb(50, 177, 203); */
+    border-radius: 10px;
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    
+    
+}
+.a .b{
+    /* border: 2px solid blueviolet; */
+    height:300px;
+    width: 200px;
+    margin: .5em;
+    border-radius: 5px;
+}
